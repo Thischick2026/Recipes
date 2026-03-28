@@ -1,0 +1,226 @@
+{
+  "version": "1.0",
+  "note": "cuisine_groups defines which cuisines naturally mix. universal items match any group. Each group also has a display name and a set of meal name templates.",
+
+  "cuisine_groups": {
+    "japanese": {
+      "label": "Japanese",
+      "mixes_with": ["asian", "korean", "universal"],
+      "meal_templates": [
+        "{anchor} Donburi Bowl",
+        "{glue} {anchor} Rice Bowl",
+        "Teriyaki {anchor} Plate",
+        "{anchor} Bento Plate",
+        "Miso {anchor} Bowl"
+      ]
+    },
+    "korean": {
+      "label": "Korean",
+      "mixes_with": ["asian", "japanese", "universal"],
+      "meal_templates": [
+        "{anchor} Bibimbap Bowl",
+        "Gochujang {anchor} Rice Bowl",
+        "Korean {anchor} Plate",
+        "{anchor} & Kimchi Bowl",
+        "Seoul-Style {anchor} Bowl"
+      ]
+    },
+    "chinese": {
+      "label": "Chinese",
+      "mixes_with": ["asian", "japanese", "korean", "universal"],
+      "meal_templates": [
+        "{anchor} Stir-Fry Bowl",
+        "Wok-Tossed {anchor} Plate",
+        "{glue} {anchor} with {fuel}",
+        "Cantonese {anchor} Plate"
+      ]
+    },
+    "thai": {
+      "label": "Thai",
+      "mixes_with": ["asian", "vietnamese", "universal"],
+      "meal_templates": [
+        "{anchor} Pad Thai Bowl",
+        "Thai {anchor} Curry Plate",
+        "Coconut {anchor} Bowl",
+        "{anchor} Satay Plate"
+      ]
+    },
+    "vietnamese": {
+      "label": "Vietnamese",
+      "mixes_with": ["asian", "thai", "universal"],
+      "meal_templates": [
+        "{anchor} Pho Bowl",
+        "Vietnamese {anchor} Plate",
+        "{anchor} Bánh Mì Bowl",
+        "Lemongrass {anchor} Bowl"
+      ]
+    },
+    "asian": {
+      "label": "Asian Fusion",
+      "mixes_with": ["japanese", "korean", "chinese", "thai", "vietnamese", "universal"],
+      "meal_templates": [
+        "{anchor} Asian Fusion Bowl",
+        "Sesame {anchor} Rice Plate",
+        "{glue} {anchor} Bowl",
+        "Pan-Asian {anchor} Plate"
+      ]
+    },
+    "italian": {
+      "label": "Italian",
+      "mixes_with": ["mediterranean", "european", "french", "universal"],
+      "meal_templates": [
+        "{anchor} Pasta Plate",
+        "{fuel} with {anchor} & {glue}",
+        "Italian {anchor} Bowl",
+        "{anchor} alla {glue}",
+        "Rustic {anchor} Plate"
+      ]
+    },
+    "mediterranean": {
+      "label": "Mediterranean",
+      "mixes_with": ["italian", "greek", "middle-eastern", "north-african", "european", "universal"],
+      "meal_templates": [
+        "Mediterranean {anchor} Bowl",
+        "{anchor} & {protector} Plate",
+        "Herb-Roasted {anchor} Bowl",
+        "Mezze {anchor} Plate"
+      ]
+    },
+    "greek": {
+      "label": "Greek",
+      "mixes_with": ["mediterranean", "middle-eastern", "european", "universal"],
+      "meal_templates": [
+        "Greek {anchor} Bowl",
+        "{anchor} Souvlaki Plate",
+        "{anchor} & Feta Plate",
+        "Aegean {anchor} Bowl"
+      ]
+    },
+    "middle-eastern": {
+      "label": "Middle Eastern",
+      "mixes_with": ["mediterranean", "greek", "north-african", "indian", "universal"],
+      "meal_templates": [
+        "{anchor} Shawarma Bowl",
+        "Spiced {anchor} Plate",
+        "{anchor} with {glue} & {fuel}",
+        "Levantine {anchor} Bowl"
+      ]
+    },
+    "indian": {
+      "label": "Indian",
+      "mixes_with": ["middle-eastern", "asian", "universal"],
+      "meal_templates": [
+        "{anchor} Curry Bowl",
+        "Masala {anchor} Plate",
+        "{anchor} Dal Bowl",
+        "Spiced {anchor} & {fuel} Plate"
+      ]
+    },
+    "mexican": {
+      "label": "Mexican",
+      "mixes_with": ["latin", "tex-mex", "american", "universal"],
+      "meal_templates": [
+        "{anchor} Taco Bowl",
+        "{anchor} Burrito Bowl",
+        "Mexican {anchor} Plate",
+        "{anchor} Fiesta Bowl"
+      ]
+    },
+    "latin": {
+      "label": "Latin",
+      "mixes_with": ["mexican", "caribbean", "american", "universal"],
+      "meal_templates": [
+        "Latin {anchor} Bowl",
+        "{anchor} & {fuel} Plate",
+        "Sofrito {anchor} Bowl",
+        "Latin Fusion {anchor} Plate"
+      ]
+    },
+    "american": {
+      "label": "American",
+      "mixes_with": ["european", "mexican", "latin", "universal"],
+      "meal_templates": [
+        "{anchor} Power Bowl",
+        "Loaded {anchor} Plate",
+        "{anchor} Skillet Bowl",
+        "Classic {anchor} Plate"
+      ]
+    },
+    "french": {
+      "label": "French",
+      "mixes_with": ["european", "mediterranean", "italian", "universal"],
+      "meal_templates": [
+        "Bistro {anchor} Plate",
+        "{anchor} Provençal Bowl",
+        "French-Style {anchor} Plate",
+        "{anchor} with {glue}"
+      ]
+    },
+    "european": {
+      "label": "European",
+      "mixes_with": ["french", "german", "italian", "mediterranean", "british", "universal"],
+      "meal_templates": [
+        "Rustic {anchor} Plate",
+        "{anchor} & {fuel} Bowl",
+        "Hearty {anchor} Plate",
+        "European {anchor} Bowl"
+      ]
+    },
+    "german": {
+      "label": "German",
+      "mixes_with": ["european", "eastern-european", "universal"],
+      "meal_templates": [
+        "Hearty {anchor} Plate",
+        "{anchor} & {protector} Bowl",
+        "German-Style {anchor} Plate"
+      ]
+    },
+    "north-african": {
+      "label": "North African",
+      "mixes_with": ["mediterranean", "middle-eastern", "universal"],
+      "meal_templates": [
+        "{anchor} Tagine Bowl",
+        "Spiced {anchor} Couscous Plate",
+        "Maghrebi {anchor} Bowl"
+      ]
+    },
+    "tropical": {
+      "label": "Tropical",
+      "mixes_with": ["latin", "caribbean", "asian", "universal"],
+      "meal_templates": [
+        "Tropical {anchor} Bowl",
+        "{anchor} Island Plate",
+        "Coconut {anchor} Bowl"
+      ]
+    },
+    "universal": {
+      "label": "Universal",
+      "mixes_with": ["japanese","korean","chinese","thai","vietnamese","asian","italian","mediterranean","greek","middle-eastern","indian","mexican","latin","american","french","european","german","north-african","tropical"],
+      "meal_templates": [
+        "{anchor} Power Bowl",
+        "Zero-Waste {anchor} Plate",
+        "Rule of 4 {anchor} Bowl",
+        "{anchor} Pantry Bowl"
+      ]
+    }
+  },
+
+  "hard_blocks": [
+    ["italian","korean"],
+    ["italian","thai"],
+    ["italian","indian"],
+    ["italian","mexican"],
+    ["german","asian"],
+    ["german","japanese"],
+    ["german","korean"],
+    ["german","thai"],
+    ["french","korean"],
+    ["french","thai"],
+    ["french","indian"],
+    ["french","mexican"],
+    ["greek","korean"],
+    ["greek","thai"],
+    ["greek","indian"],
+    ["greek","mexican"]
+  ]
+}

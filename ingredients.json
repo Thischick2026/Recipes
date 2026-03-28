@@ -1,0 +1,1857 @@
+{
+  "version": "2.0",
+  "note": "Each item has: cat (anchor/fuel/protector/glue), cuisine tags, flavor profile, and a friendly display name",
+  "items": [
+    {
+      "name": "chicken breast",
+      "cat": "anchor",
+      "cuisine": [
+        "universal"
+      ],
+      "flavor": [
+        "savory",
+        "mild"
+      ]
+    },
+    {
+      "name": "ground beef",
+      "cat": "anchor",
+      "cuisine": [
+        "american",
+        "korean",
+        "mexican",
+        "italian"
+      ],
+      "flavor": [
+        "rich",
+        "savory",
+        "hearty"
+      ]
+    },
+    {
+      "name": "salmon",
+      "cat": "anchor",
+      "cuisine": [
+        "japanese",
+        "nordic",
+        "universal"
+      ],
+      "flavor": [
+        "rich",
+        "omega3",
+        "buttery"
+      ]
+    },
+    {
+      "name": "tuna",
+      "cat": "anchor",
+      "cuisine": [
+        "japanese",
+        "mediterranean",
+        "american"
+      ],
+      "flavor": [
+        "mild",
+        "savory"
+      ]
+    },
+    {
+      "name": "shrimp",
+      "cat": "anchor",
+      "cuisine": [
+        "asian",
+        "cajun",
+        "mediterranean",
+        "mexican"
+      ],
+      "flavor": [
+        "sweet",
+        "light",
+        "briny"
+      ]
+    },
+    {
+      "name": "pork belly",
+      "cat": "anchor",
+      "cuisine": [
+        "korean",
+        "chinese",
+        "taiwanese"
+      ],
+      "flavor": [
+        "rich",
+        "fatty",
+        "savory"
+      ]
+    },
+    {
+      "name": "pork chop",
+      "cat": "anchor",
+      "cuisine": [
+        "american",
+        "german",
+        "french"
+      ],
+      "flavor": [
+        "savory",
+        "hearty"
+      ]
+    },
+    {
+      "name": "bacon",
+      "cat": "anchor",
+      "cuisine": [
+        "american",
+        "british"
+      ],
+      "flavor": [
+        "smoky",
+        "salty",
+        "rich"
+      ]
+    },
+    {
+      "name": "sausage",
+      "cat": "anchor",
+      "cuisine": [
+        "american",
+        "german",
+        "italian"
+      ],
+      "flavor": [
+        "smoky",
+        "hearty",
+        "savory"
+      ]
+    },
+    {
+      "name": "italian sausage",
+      "cat": "anchor",
+      "cuisine": [
+        "italian"
+      ],
+      "flavor": [
+        "herby",
+        "savory",
+        "rich"
+      ]
+    },
+    {
+      "name": "chorizo",
+      "cat": "anchor",
+      "cuisine": [
+        "mexican",
+        "spanish"
+      ],
+      "flavor": [
+        "smoky",
+        "spicy",
+        "rich"
+      ]
+    },
+    {
+      "name": "turkey",
+      "cat": "anchor",
+      "cuisine": [
+        "american"
+      ],
+      "flavor": [
+        "mild",
+        "lean",
+        "savory"
+      ]
+    },
+    {
+      "name": "eggs",
+      "cat": "anchor",
+      "cuisine": [
+        "universal"
+      ],
+      "flavor": [
+        "mild",
+        "rich",
+        "creamy"
+      ]
+    },
+    {
+      "name": "tofu",
+      "cat": "anchor",
+      "cuisine": [
+        "asian",
+        "japanese",
+        "korean",
+        "chinese"
+      ],
+      "flavor": [
+        "mild",
+        "neutral"
+      ]
+    },
+    {
+      "name": "tempeh",
+      "cat": "anchor",
+      "cuisine": [
+        "indonesian",
+        "asian"
+      ],
+      "flavor": [
+        "nutty",
+        "earthy",
+        "savory"
+      ]
+    },
+    {
+      "name": "lentils",
+      "cat": "anchor",
+      "cuisine": [
+        "indian",
+        "mediterranean",
+        "french"
+      ],
+      "flavor": [
+        "earthy",
+        "hearty"
+      ]
+    },
+    {
+      "name": "chickpeas",
+      "cat": "anchor",
+      "cuisine": [
+        "mediterranean",
+        "indian",
+        "middle-eastern"
+      ],
+      "flavor": [
+        "nutty",
+        "mild",
+        "hearty"
+      ]
+    },
+    {
+      "name": "black beans",
+      "cat": "anchor",
+      "cuisine": [
+        "mexican",
+        "latin"
+      ],
+      "flavor": [
+        "earthy",
+        "hearty"
+      ]
+    },
+    {
+      "name": "cod",
+      "cat": "anchor",
+      "cuisine": [
+        "nordic",
+        "british",
+        "mediterranean"
+      ],
+      "flavor": [
+        "mild",
+        "flaky",
+        "light"
+      ]
+    },
+    {
+      "name": "sardines",
+      "cat": "anchor",
+      "cuisine": [
+        "mediterranean",
+        "portuguese"
+      ],
+      "flavor": [
+        "rich",
+        "briny",
+        "umami"
+      ]
+    },
+    {
+      "name": "lamb",
+      "cat": "anchor",
+      "cuisine": [
+        "mediterranean",
+        "middle-eastern",
+        "indian"
+      ],
+      "flavor": [
+        "rich",
+        "gamey",
+        "savory"
+      ]
+    },
+    {
+      "name": "duck",
+      "cat": "anchor",
+      "cuisine": [
+        "french",
+        "chinese",
+        "asian"
+      ],
+      "flavor": [
+        "rich",
+        "fatty",
+        "savory"
+      ]
+    },
+    {
+      "name": "greek yogurt",
+      "cat": "anchor",
+      "cuisine": [
+        "mediterranean",
+        "universal"
+      ],
+      "flavor": [
+        "tangy",
+        "creamy",
+        "light"
+      ]
+    },
+    {
+      "name": "cottage cheese",
+      "cat": "anchor",
+      "cuisine": [
+        "american",
+        "universal"
+      ],
+      "flavor": [
+        "mild",
+        "creamy",
+        "light"
+      ]
+    },
+    {
+      "name": "edamame",
+      "cat": "anchor",
+      "cuisine": [
+        "japanese",
+        "asian"
+      ],
+      "flavor": [
+        "sweet",
+        "mild",
+        "nutty"
+      ]
+    },
+    {
+      "name": "ham",
+      "cat": "anchor",
+      "cuisine": [
+        "american",
+        "french",
+        "german"
+      ],
+      "flavor": [
+        "salty",
+        "smoky",
+        "mild"
+      ]
+    },
+    {
+      "name": "crab",
+      "cat": "anchor",
+      "cuisine": [
+        "american",
+        "japanese",
+        "asian"
+      ],
+      "flavor": [
+        "sweet",
+        "briny",
+        "delicate"
+      ]
+    },
+    {
+      "name": "beef steak",
+      "cat": "anchor",
+      "cuisine": [
+        "american",
+        "french",
+        "latin"
+      ],
+      "flavor": [
+        "rich",
+        "savory",
+        "hearty"
+      ]
+    },
+    {
+      "name": "white rice",
+      "cat": "fuel",
+      "cuisine": [
+        "asian",
+        "japanese",
+        "korean",
+        "chinese",
+        "universal"
+      ],
+      "flavor": [
+        "neutral",
+        "mild"
+      ]
+    },
+    {
+      "name": "brown rice",
+      "cat": "fuel",
+      "cuisine": [
+        "asian",
+        "universal",
+        "american"
+      ],
+      "flavor": [
+        "nutty",
+        "mild"
+      ]
+    },
+    {
+      "name": "pasta",
+      "cat": "fuel",
+      "cuisine": [
+        "italian"
+      ],
+      "flavor": [
+        "neutral",
+        "hearty"
+      ]
+    },
+    {
+      "name": "spaghetti",
+      "cat": "fuel",
+      "cuisine": [
+        "italian"
+      ],
+      "flavor": [
+        "neutral",
+        "hearty"
+      ]
+    },
+    {
+      "name": "penne",
+      "cat": "fuel",
+      "cuisine": [
+        "italian"
+      ],
+      "flavor": [
+        "neutral",
+        "hearty"
+      ]
+    },
+    {
+      "name": "bread",
+      "cat": "fuel",
+      "cuisine": [
+        "american",
+        "european",
+        "universal"
+      ],
+      "flavor": [
+        "neutral",
+        "mild",
+        "yeasty"
+      ]
+    },
+    {
+      "name": "sourdough",
+      "cat": "fuel",
+      "cuisine": [
+        "american",
+        "european"
+      ],
+      "flavor": [
+        "tangy",
+        "chewy",
+        "yeasty"
+      ]
+    },
+    {
+      "name": "baguette",
+      "cat": "fuel",
+      "cuisine": [
+        "french"
+      ],
+      "flavor": [
+        "mild",
+        "crusty",
+        "yeasty"
+      ]
+    },
+    {
+      "name": "potato",
+      "cat": "fuel",
+      "cuisine": [
+        "american",
+        "european",
+        "universal"
+      ],
+      "flavor": [
+        "mild",
+        "starchy",
+        "hearty"
+      ]
+    },
+    {
+      "name": "sweet potato",
+      "cat": "fuel",
+      "cuisine": [
+        "american",
+        "universal"
+      ],
+      "flavor": [
+        "sweet",
+        "starchy",
+        "earthy"
+      ]
+    },
+    {
+      "name": "oats",
+      "cat": "fuel",
+      "cuisine": [
+        "american",
+        "british",
+        "universal"
+      ],
+      "flavor": [
+        "mild",
+        "nutty",
+        "wholesome"
+      ]
+    },
+    {
+      "name": "tortilla",
+      "cat": "fuel",
+      "cuisine": [
+        "mexican",
+        "tex-mex"
+      ],
+      "flavor": [
+        "mild",
+        "neutral"
+      ]
+    },
+    {
+      "name": "noodles",
+      "cat": "fuel",
+      "cuisine": [
+        "asian",
+        "chinese",
+        "japanese",
+        "korean"
+      ],
+      "flavor": [
+        "neutral",
+        "chewy"
+      ]
+    },
+    {
+      "name": "ramen noodles",
+      "cat": "fuel",
+      "cuisine": [
+        "japanese",
+        "korean"
+      ],
+      "flavor": [
+        "chewy",
+        "neutral"
+      ]
+    },
+    {
+      "name": "udon",
+      "cat": "fuel",
+      "cuisine": [
+        "japanese"
+      ],
+      "flavor": [
+        "mild",
+        "chewy",
+        "neutral"
+      ]
+    },
+    {
+      "name": "rice noodles",
+      "cat": "fuel",
+      "cuisine": [
+        "thai",
+        "vietnamese",
+        "asian"
+      ],
+      "flavor": [
+        "light",
+        "neutral",
+        "silky"
+      ]
+    },
+    {
+      "name": "quinoa",
+      "cat": "fuel",
+      "cuisine": [
+        "american",
+        "universal",
+        "latin"
+      ],
+      "flavor": [
+        "nutty",
+        "mild",
+        "earthy"
+      ]
+    },
+    {
+      "name": "couscous",
+      "cat": "fuel",
+      "cuisine": [
+        "north-african",
+        "mediterranean",
+        "middle-eastern"
+      ],
+      "flavor": [
+        "mild",
+        "light",
+        "nutty"
+      ]
+    },
+    {
+      "name": "pita",
+      "cat": "fuel",
+      "cuisine": [
+        "middle-eastern",
+        "mediterranean",
+        "greek"
+      ],
+      "flavor": [
+        "mild",
+        "soft",
+        "neutral"
+      ]
+    },
+    {
+      "name": "naan",
+      "cat": "fuel",
+      "cuisine": [
+        "indian"
+      ],
+      "flavor": [
+        "soft",
+        "mild",
+        "buttery"
+      ]
+    },
+    {
+      "name": "corn tortilla",
+      "cat": "fuel",
+      "cuisine": [
+        "mexican"
+      ],
+      "flavor": [
+        "earthy",
+        "mild",
+        "nutty"
+      ]
+    },
+    {
+      "name": "polenta",
+      "cat": "fuel",
+      "cuisine": [
+        "italian"
+      ],
+      "flavor": [
+        "mild",
+        "creamy",
+        "corn"
+      ]
+    },
+    {
+      "name": "barley",
+      "cat": "fuel",
+      "cuisine": [
+        "european",
+        "mediterranean"
+      ],
+      "flavor": [
+        "nutty",
+        "chewy",
+        "hearty"
+      ]
+    },
+    {
+      "name": "banana",
+      "cat": "fuel",
+      "cuisine": [
+        "universal"
+      ],
+      "flavor": [
+        "sweet",
+        "creamy",
+        "mild"
+      ]
+    },
+    {
+      "name": "corn",
+      "cat": "fuel",
+      "cuisine": [
+        "american",
+        "mexican",
+        "universal"
+      ],
+      "flavor": [
+        "sweet",
+        "starchy"
+      ]
+    },
+    {
+      "name": "plantain",
+      "cat": "fuel",
+      "cuisine": [
+        "latin",
+        "caribbean",
+        "african"
+      ],
+      "flavor": [
+        "sweet",
+        "starchy",
+        "rich"
+      ]
+    },
+    {
+      "name": "bagel",
+      "cat": "fuel",
+      "cuisine": [
+        "american",
+        "jewish-american"
+      ],
+      "flavor": [
+        "chewy",
+        "mild",
+        "yeasty"
+      ]
+    },
+    {
+      "name": "broccoli",
+      "cat": "protector",
+      "cuisine": [
+        "universal",
+        "asian",
+        "american",
+        "italian"
+      ],
+      "flavor": [
+        "earthy",
+        "mild",
+        "slightly-bitter"
+      ]
+    },
+    {
+      "name": "spinach",
+      "cat": "protector",
+      "cuisine": [
+        "universal",
+        "italian",
+        "indian",
+        "mediterranean"
+      ],
+      "flavor": [
+        "mild",
+        "earthy",
+        "green"
+      ]
+    },
+    {
+      "name": "kale",
+      "cat": "protector",
+      "cuisine": [
+        "american",
+        "mediterranean",
+        "universal"
+      ],
+      "flavor": [
+        "bitter",
+        "earthy",
+        "hearty"
+      ]
+    },
+    {
+      "name": "kimchi",
+      "cat": "protector",
+      "cuisine": [
+        "korean"
+      ],
+      "flavor": [
+        "spicy",
+        "sour",
+        "fermented",
+        "umami"
+      ]
+    },
+    {
+      "name": "sauerkraut",
+      "cat": "protector",
+      "cuisine": [
+        "german",
+        "eastern-european"
+      ],
+      "flavor": [
+        "sour",
+        "tangy",
+        "fermented"
+      ]
+    },
+    {
+      "name": "avocado",
+      "cat": "protector",
+      "cuisine": [
+        "mexican",
+        "american",
+        "universal"
+      ],
+      "flavor": [
+        "creamy",
+        "mild",
+        "rich",
+        "buttery"
+      ]
+    },
+    {
+      "name": "tomato",
+      "cat": "protector",
+      "cuisine": [
+        "universal",
+        "italian",
+        "mediterranean",
+        "mexican"
+      ],
+      "flavor": [
+        "acidic",
+        "sweet",
+        "bright"
+      ]
+    },
+    {
+      "name": "cucumber",
+      "cat": "protector",
+      "cuisine": [
+        "universal",
+        "japanese",
+        "korean",
+        "mediterranean",
+        "greek"
+      ],
+      "flavor": [
+        "cool",
+        "fresh",
+        "mild"
+      ]
+    },
+    {
+      "name": "carrot",
+      "cat": "protector",
+      "cuisine": [
+        "universal"
+      ],
+      "flavor": [
+        "sweet",
+        "earthy",
+        "crunchy"
+      ]
+    },
+    {
+      "name": "mushroom",
+      "cat": "protector",
+      "cuisine": [
+        "universal",
+        "japanese",
+        "italian",
+        "french",
+        "asian"
+      ],
+      "flavor": [
+        "umami",
+        "earthy",
+        "savory"
+      ]
+    },
+    {
+      "name": "shiitake mushroom",
+      "cat": "protector",
+      "cuisine": [
+        "japanese",
+        "korean",
+        "chinese",
+        "asian"
+      ],
+      "flavor": [
+        "umami",
+        "earthy",
+        "rich"
+      ]
+    },
+    {
+      "name": "cabbage",
+      "cat": "protector",
+      "cuisine": [
+        "korean",
+        "german",
+        "asian",
+        "universal"
+      ],
+      "flavor": [
+        "mild",
+        "crunchy",
+        "slightly-sweet"
+      ]
+    },
+    {
+      "name": "bok choy",
+      "cat": "protector",
+      "cuisine": [
+        "chinese",
+        "asian",
+        "japanese"
+      ],
+      "flavor": [
+        "mild",
+        "crisp",
+        "slightly-sweet"
+      ]
+    },
+    {
+      "name": "bell pepper",
+      "cat": "protector",
+      "cuisine": [
+        "universal",
+        "italian",
+        "mexican",
+        "american",
+        "asian"
+      ],
+      "flavor": [
+        "sweet",
+        "bright",
+        "crisp"
+      ]
+    },
+    {
+      "name": "zucchini",
+      "cat": "protector",
+      "cuisine": [
+        "italian",
+        "mediterranean",
+        "american"
+      ],
+      "flavor": [
+        "mild",
+        "light",
+        "slightly-sweet"
+      ]
+    },
+    {
+      "name": "onion",
+      "cat": "protector",
+      "cuisine": [
+        "universal"
+      ],
+      "flavor": [
+        "pungent",
+        "sweet when cooked",
+        "savory"
+      ]
+    },
+    {
+      "name": "green onion",
+      "cat": "protector",
+      "cuisine": [
+        "asian",
+        "korean",
+        "japanese",
+        "universal"
+      ],
+      "flavor": [
+        "mild",
+        "fresh",
+        "pungent"
+      ]
+    },
+    {
+      "name": "asparagus",
+      "cat": "protector",
+      "cuisine": [
+        "french",
+        "italian",
+        "american",
+        "european"
+      ],
+      "flavor": [
+        "earthy",
+        "grassy",
+        "sweet"
+      ]
+    },
+    {
+      "name": "beets",
+      "cat": "protector",
+      "cuisine": [
+        "european",
+        "american",
+        "mediterranean"
+      ],
+      "flavor": [
+        "earthy",
+        "sweet",
+        "rich"
+      ]
+    },
+    {
+      "name": "leek",
+      "cat": "protector",
+      "cuisine": [
+        "french",
+        "european",
+        "british"
+      ],
+      "flavor": [
+        "mild",
+        "sweet",
+        "oniony"
+      ]
+    },
+    {
+      "name": "edamame",
+      "cat": "protector",
+      "cuisine": [
+        "japanese",
+        "asian"
+      ],
+      "flavor": [
+        "sweet",
+        "mild",
+        "nutty"
+      ]
+    },
+    {
+      "name": "pea",
+      "cat": "protector",
+      "cuisine": [
+        "british",
+        "european",
+        "indian",
+        "universal"
+      ],
+      "flavor": [
+        "sweet",
+        "light",
+        "fresh"
+      ]
+    },
+    {
+      "name": "corn",
+      "cat": "protector",
+      "cuisine": [
+        "american",
+        "mexican",
+        "universal"
+      ],
+      "flavor": [
+        "sweet",
+        "starchy"
+      ]
+    },
+    {
+      "name": "napa cabbage",
+      "cat": "protector",
+      "cuisine": [
+        "korean",
+        "chinese",
+        "asian"
+      ],
+      "flavor": [
+        "mild",
+        "crisp",
+        "slightly-sweet"
+      ]
+    },
+    {
+      "name": "daikon",
+      "cat": "protector",
+      "cuisine": [
+        "japanese",
+        "korean",
+        "asian"
+      ],
+      "flavor": [
+        "mild",
+        "crisp",
+        "peppery"
+      ]
+    },
+    {
+      "name": "mango",
+      "cat": "protector",
+      "cuisine": [
+        "thai",
+        "indian",
+        "mexican",
+        "tropical",
+        "asian"
+      ],
+      "flavor": [
+        "sweet",
+        "tropical",
+        "bright"
+      ]
+    },
+    {
+      "name": "pineapple",
+      "cat": "protector",
+      "cuisine": [
+        "tropical",
+        "hawaiian",
+        "latin"
+      ],
+      "flavor": [
+        "sweet",
+        "acidic",
+        "bright"
+      ]
+    },
+    {
+      "name": "apple",
+      "cat": "protector",
+      "cuisine": [
+        "american",
+        "european",
+        "universal"
+      ],
+      "flavor": [
+        "sweet",
+        "tart",
+        "crisp"
+      ]
+    },
+    {
+      "name": "blueberry",
+      "cat": "protector",
+      "cuisine": [
+        "american",
+        "universal"
+      ],
+      "flavor": [
+        "sweet",
+        "tart",
+        "bright"
+      ]
+    },
+    {
+      "name": "strawberry",
+      "cat": "protector",
+      "cuisine": [
+        "american",
+        "european",
+        "universal"
+      ],
+      "flavor": [
+        "sweet",
+        "bright",
+        "fruity"
+      ]
+    },
+    {
+      "name": "lemon",
+      "cat": "protector",
+      "cuisine": [
+        "mediterranean",
+        "universal"
+      ],
+      "flavor": [
+        "acidic",
+        "bright",
+        "citrus"
+      ]
+    },
+    {
+      "name": "lime",
+      "cat": "protector",
+      "cuisine": [
+        "mexican",
+        "thai",
+        "asian",
+        "latin",
+        "universal"
+      ],
+      "flavor": [
+        "acidic",
+        "bright",
+        "citrus"
+      ]
+    },
+    {
+      "name": "pickle",
+      "cat": "protector",
+      "cuisine": [
+        "american",
+        "german",
+        "eastern-european"
+      ],
+      "flavor": [
+        "tangy",
+        "acidic",
+        "crunchy"
+      ]
+    },
+    {
+      "name": "lettuce",
+      "cat": "protector",
+      "cuisine": [
+        "american",
+        "universal",
+        "mediterranean"
+      ],
+      "flavor": [
+        "mild",
+        "fresh",
+        "crisp"
+      ]
+    },
+    {
+      "name": "arugula",
+      "cat": "protector",
+      "cuisine": [
+        "italian",
+        "mediterranean"
+      ],
+      "flavor": [
+        "peppery",
+        "bitter",
+        "fresh"
+      ]
+    },
+    {
+      "name": "celery",
+      "cat": "protector",
+      "cuisine": [
+        "american",
+        "universal"
+      ],
+      "flavor": [
+        "mild",
+        "crunchy",
+        "fresh"
+      ]
+    },
+    {
+      "name": "cauliflower",
+      "cat": "protector",
+      "cuisine": [
+        "indian",
+        "american",
+        "mediterranean",
+        "universal"
+      ],
+      "flavor": [
+        "mild",
+        "nutty"
+      ]
+    },
+    {
+      "name": "eggplant",
+      "cat": "protector",
+      "cuisine": [
+        "italian",
+        "middle-eastern",
+        "mediterranean",
+        "asian"
+      ],
+      "flavor": [
+        "rich",
+        "earthy",
+        "mild"
+      ]
+    },
+    {
+      "name": "sweet corn",
+      "cat": "protector",
+      "cuisine": [
+        "american",
+        "mexican",
+        "universal"
+      ],
+      "flavor": [
+        "sweet",
+        "starchy"
+      ]
+    },
+    {
+      "name": "soy sauce",
+      "cat": "glue",
+      "cuisine": [
+        "asian",
+        "japanese",
+        "korean",
+        "chinese"
+      ],
+      "flavor": [
+        "umami",
+        "salty",
+        "savory"
+      ]
+    },
+    {
+      "name": "sesame oil",
+      "cat": "glue",
+      "cuisine": [
+        "asian",
+        "korean",
+        "japanese",
+        "chinese"
+      ],
+      "flavor": [
+        "nutty",
+        "toasty",
+        "rich"
+      ]
+    },
+    {
+      "name": "miso",
+      "cat": "glue",
+      "cuisine": [
+        "japanese"
+      ],
+      "flavor": [
+        "umami",
+        "salty",
+        "fermented",
+        "savory"
+      ]
+    },
+    {
+      "name": "gochujang",
+      "cat": "glue",
+      "cuisine": [
+        "korean"
+      ],
+      "flavor": [
+        "spicy",
+        "sweet",
+        "fermented",
+        "umami"
+      ]
+    },
+    {
+      "name": "hoisin sauce",
+      "cat": "glue",
+      "cuisine": [
+        "chinese",
+        "asian"
+      ],
+      "flavor": [
+        "sweet",
+        "umami",
+        "thick"
+      ]
+    },
+    {
+      "name": "oyster sauce",
+      "cat": "glue",
+      "cuisine": [
+        "chinese",
+        "asian"
+      ],
+      "flavor": [
+        "umami",
+        "sweet",
+        "savory"
+      ]
+    },
+    {
+      "name": "fish sauce",
+      "cat": "glue",
+      "cuisine": [
+        "thai",
+        "vietnamese",
+        "asian"
+      ],
+      "flavor": [
+        "pungent",
+        "salty",
+        "umami"
+      ]
+    },
+    {
+      "name": "rice vinegar",
+      "cat": "glue",
+      "cuisine": [
+        "asian",
+        "japanese",
+        "korean",
+        "chinese"
+      ],
+      "flavor": [
+        "mild",
+        "acidic",
+        "tangy"
+      ]
+    },
+    {
+      "name": "ginger",
+      "cat": "glue",
+      "cuisine": [
+        "asian",
+        "indian",
+        "universal"
+      ],
+      "flavor": [
+        "spicy",
+        "warm",
+        "bright",
+        "aromatic"
+      ]
+    },
+    {
+      "name": "garlic",
+      "cat": "glue",
+      "cuisine": [
+        "universal"
+      ],
+      "flavor": [
+        "pungent",
+        "savory",
+        "aromatic"
+      ]
+    },
+    {
+      "name": "olive oil",
+      "cat": "glue",
+      "cuisine": [
+        "mediterranean",
+        "italian",
+        "greek",
+        "universal"
+      ],
+      "flavor": [
+        "fruity",
+        "mild",
+        "rich"
+      ]
+    },
+    {
+      "name": "butter",
+      "cat": "glue",
+      "cuisine": [
+        "french",
+        "american",
+        "european",
+        "universal"
+      ],
+      "flavor": [
+        "rich",
+        "creamy",
+        "mild"
+      ]
+    },
+    {
+      "name": "parmesan",
+      "cat": "glue",
+      "cuisine": [
+        "italian"
+      ],
+      "flavor": [
+        "salty",
+        "umami",
+        "nutty",
+        "sharp"
+      ]
+    },
+    {
+      "name": "mozzarella",
+      "cat": "glue",
+      "cuisine": [
+        "italian"
+      ],
+      "flavor": [
+        "mild",
+        "creamy",
+        "milky"
+      ]
+    },
+    {
+      "name": "feta",
+      "cat": "glue",
+      "cuisine": [
+        "greek",
+        "mediterranean"
+      ],
+      "flavor": [
+        "tangy",
+        "salty",
+        "crumbly"
+      ]
+    },
+    {
+      "name": "cheddar",
+      "cat": "glue",
+      "cuisine": [
+        "american",
+        "british"
+      ],
+      "flavor": [
+        "sharp",
+        "rich",
+        "creamy"
+      ]
+    },
+    {
+      "name": "cream cheese",
+      "cat": "glue",
+      "cuisine": [
+        "american",
+        "universal"
+      ],
+      "flavor": [
+        "mild",
+        "creamy",
+        "tangy"
+      ]
+    },
+    {
+      "name": "pesto",
+      "cat": "glue",
+      "cuisine": [
+        "italian"
+      ],
+      "flavor": [
+        "herby",
+        "garlicky",
+        "rich",
+        "bright"
+      ]
+    },
+    {
+      "name": "tomato sauce",
+      "cat": "glue",
+      "cuisine": [
+        "italian",
+        "american",
+        "mediterranean"
+      ],
+      "flavor": [
+        "acidic",
+        "savory",
+        "sweet"
+      ]
+    },
+    {
+      "name": "salsa",
+      "cat": "glue",
+      "cuisine": [
+        "mexican",
+        "tex-mex"
+      ],
+      "flavor": [
+        "bright",
+        "acidic",
+        "fresh",
+        "spicy"
+      ]
+    },
+    {
+      "name": "guacamole",
+      "cat": "glue",
+      "cuisine": [
+        "mexican"
+      ],
+      "flavor": [
+        "creamy",
+        "rich",
+        "mild",
+        "fresh"
+      ]
+    },
+    {
+      "name": "sour cream",
+      "cat": "glue",
+      "cuisine": [
+        "american",
+        "mexican",
+        "eastern-european"
+      ],
+      "flavor": [
+        "tangy",
+        "creamy",
+        "cooling"
+      ]
+    },
+    {
+      "name": "hummus",
+      "cat": "glue",
+      "cuisine": [
+        "middle-eastern",
+        "mediterranean"
+      ],
+      "flavor": [
+        "nutty",
+        "creamy",
+        "earthy"
+      ]
+    },
+    {
+      "name": "tahini",
+      "cat": "glue",
+      "cuisine": [
+        "middle-eastern",
+        "mediterranean"
+      ],
+      "flavor": [
+        "nutty",
+        "rich",
+        "sesame"
+      ]
+    },
+    {
+      "name": "tzatziki",
+      "cat": "glue",
+      "cuisine": [
+        "greek",
+        "mediterranean"
+      ],
+      "flavor": [
+        "creamy",
+        "tangy",
+        "fresh",
+        "herby"
+      ]
+    },
+    {
+      "name": "curry paste",
+      "cat": "glue",
+      "cuisine": [
+        "indian",
+        "thai"
+      ],
+      "flavor": [
+        "spicy",
+        "aromatic",
+        "complex"
+      ]
+    },
+    {
+      "name": "coconut milk",
+      "cat": "glue",
+      "cuisine": [
+        "thai",
+        "indian",
+        "caribbean",
+        "asian"
+      ],
+      "flavor": [
+        "sweet",
+        "rich",
+        "creamy",
+        "tropical"
+      ]
+    },
+    {
+      "name": "peanut sauce",
+      "cat": "glue",
+      "cuisine": [
+        "thai",
+        "indonesian",
+        "asian"
+      ],
+      "flavor": [
+        "rich",
+        "nutty",
+        "savory",
+        "slightly-sweet"
+      ]
+    },
+    {
+      "name": "sriracha",
+      "cat": "glue",
+      "cuisine": [
+        "asian",
+        "thai",
+        "universal"
+      ],
+      "flavor": [
+        "spicy",
+        "garlicky",
+        "acidic"
+      ]
+    },
+    {
+      "name": "hot sauce",
+      "cat": "glue",
+      "cuisine": [
+        "american",
+        "mexican",
+        "universal"
+      ],
+      "flavor": [
+        "spicy",
+        "acidic",
+        "bright"
+      ]
+    },
+    {
+      "name": "mustard",
+      "cat": "glue",
+      "cuisine": [
+        "american",
+        "french",
+        "german",
+        "european"
+      ],
+      "flavor": [
+        "sharp",
+        "tangy",
+        "pungent"
+      ]
+    },
+    {
+      "name": "mayo",
+      "cat": "glue",
+      "cuisine": [
+        "american",
+        "japanese",
+        "universal"
+      ],
+      "flavor": [
+        "creamy",
+        "rich",
+        "mild"
+      ]
+    },
+    {
+      "name": "ranch",
+      "cat": "glue",
+      "cuisine": [
+        "american"
+      ],
+      "flavor": [
+        "creamy",
+        "herby",
+        "tangy"
+      ]
+    },
+    {
+      "name": "honey",
+      "cat": "glue",
+      "cuisine": [
+        "universal"
+      ],
+      "flavor": [
+        "sweet",
+        "floral",
+        "mild"
+      ]
+    },
+    {
+      "name": "maple syrup",
+      "cat": "glue",
+      "cuisine": [
+        "american",
+        "canadian"
+      ],
+      "flavor": [
+        "sweet",
+        "smoky",
+        "rich"
+      ]
+    },
+    {
+      "name": "balsamic glaze",
+      "cat": "glue",
+      "cuisine": [
+        "italian",
+        "mediterranean"
+      ],
+      "flavor": [
+        "sweet",
+        "acidic",
+        "rich",
+        "tangy"
+      ]
+    },
+    {
+      "name": "red wine",
+      "cat": "glue",
+      "cuisine": [
+        "french",
+        "italian",
+        "european"
+      ],
+      "flavor": [
+        "acidic",
+        "rich",
+        "complex"
+      ]
+    },
+    {
+      "name": "lemon juice",
+      "cat": "glue",
+      "cuisine": [
+        "mediterranean",
+        "universal"
+      ],
+      "flavor": [
+        "acidic",
+        "bright",
+        "citrus"
+      ]
+    },
+    {
+      "name": "lime juice",
+      "cat": "glue",
+      "cuisine": [
+        "mexican",
+        "thai",
+        "asian",
+        "latin",
+        "universal"
+      ],
+      "flavor": [
+        "acidic",
+        "bright",
+        "citrus"
+      ]
+    },
+    {
+      "name": "coconut oil",
+      "cat": "glue",
+      "cuisine": [
+        "tropical",
+        "indian",
+        "asian",
+        "universal"
+      ],
+      "flavor": [
+        "mild",
+        "slightly-sweet",
+        "rich"
+      ]
+    },
+    {
+      "name": "peanut butter",
+      "cat": "glue",
+      "cuisine": [
+        "american",
+        "asian",
+        "african"
+      ],
+      "flavor": [
+        "rich",
+        "nutty",
+        "savory-sweet"
+      ]
+    },
+    {
+      "name": "teriyaki sauce",
+      "cat": "glue",
+      "cuisine": [
+        "japanese"
+      ],
+      "flavor": [
+        "sweet",
+        "savory",
+        "umami",
+        "glossy"
+      ]
+    }
+  ]
+}
